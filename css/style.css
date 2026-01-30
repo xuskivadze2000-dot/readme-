@@ -1,0 +1,103 @@
+:root {
+    --primary-color: white;
+    --font-color: black;
+}
+
+* {
+    margin: -6px;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.body {
+    background-color: var(--primary-color);
+    color: var(--font-color);
+}
+
+.menu-list {
+    list-style: none;
+    display: flex;
+    gap: 24px;
+    text-align: center;
+    color: var(--font-color);
+}
+
+.navigation {
+    display: flex;
+    width: 1100px;
+    height: 78px;
+    justify-content: space-between;
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    background-color: var(--primary-color);
+    color: var(--font-color);
+}
+
+.intro-wrapper {
+    margin: 0 auto;
+    width: 1100px;
+    height: 444px;
+    margin-top: 42px;
+
+}
+
+.intro-content {
+    width: 50%;
+    float: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.nav-text {
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+}
+
+.divider {
+    display: flex;
+    width: 80px;
+    height: 4px;
+    color: black;
+    margin: 16px 0;
+}
+
+.button {
+    width: 211px;
+    height: 78px;
+    background-color: black;
+    color: white;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    margin-top: 20px;
+}
+
+.intro-image {
+    width: 50%;
+    float: right;
+    gap: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.clients-wrapper {
+    margin: 0 auto;
+    width: 1100px;
+    height: 100px;
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
